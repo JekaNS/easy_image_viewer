@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A full-sized view that displays the given image, supporting pinch & zoom
 class EasyImageView extends StatefulWidget {
@@ -107,8 +107,8 @@ class _EasyImageViewState extends State<EasyImageView>
       final position = _doubleTapDetails.localPosition;
       final begin = _transformationController.value;
       final end = Matrix4.identity()
-        ..translate(-position.dx, -position.dy)
-        ..scale(2.0);
+        ..translateByDouble(-position.dx, -position.dy, 0, 1)
+        ..scaleByDouble(2.0, 2.0, 2.0, 1);
 
       _updateDoubleTapAnimation(begin, end);
       _animationController.forward(from: 0.0);

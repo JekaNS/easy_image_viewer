@@ -4,8 +4,8 @@ version: 1.5.1
 homepage: https://github.com/thesmythgroup/easy_image_viewer
 
 environment:
-  sdk: ">=2.19.0 <4.0.0"  # This implies at least Dart 2.19, which comes with Flutter 3.7.0
-  flutter: ">=3.7.0"
+  sdk: ">=3.8.0 <4.0.0"
+  flutter: ">=3.32.0"
 
 topics:
   - image
@@ -18,7 +18,8 @@ dependencies:
   flutter:
     sdk: flutter
 
+  material_ui: ^1.14.0
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: 2.0.3
+  flutter_lints: ^6.0.0
